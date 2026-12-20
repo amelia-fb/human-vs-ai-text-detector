@@ -4,9 +4,9 @@ Local only: no GitHub repo yet (waiting for Maya's own yes).
 
 ## Done
 - Step 1: licence check (HC3 reddit_eli5 + wiki_csai only, see README) and scaffold
+- Step 2: `aidetect.data`: one human + one ChatGPT answer per question, tokenised spacing cleaned (else spacing gives the label away); 8,000 questions (all 842 wiki_csai + 7,158 sampled ELI5) = 16,000 texts; split by question 12,800 / 3,200; 95/5 sets via make_imbalanced: 6,737 train / 1,684 test. Median length: human 512 chars, AI 1,005.
 
 ## Next
-- Step 2: data prep: balanced set + 95/5 human-minority set, split by question; tests
 - Step 3: baselines: binary BoW and TF-IDF + logistic regression (plain vs class-weighted)
 - Step 4: imbalance: random under/oversampling, SMOTE; minority F1, macro-F1, PR-AUC; PR curve
 - Step 5: CLI `python -m aidetect "text"` + README (results, method, limitations)
