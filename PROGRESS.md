@@ -1,6 +1,6 @@
 # Progress
 
-Local only: no GitHub repo yet (waiting for Maya's own yes).
+On GitHub as a PRIVATE repo: amelia-fb/human-vs-ai-text-detector (pushed 2026-12-20). Keep it private.
 
 ## Done
 - Step 1: licence check (HC3 reddit_eli5 + wiki_csai only, see README) and scaffold
